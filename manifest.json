@@ -1,0 +1,19 @@
+
+{
+  "name": "恐怖度計算機",
+  "short_name": "恐怖度計算",
+  "description": "4つの値から恐怖度を計算するアプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#52796f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

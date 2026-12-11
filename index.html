@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#52796f">
+  <title>恐怖度計算機</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+</head>
+<body>
+  <main class="container">
+    <h1>恐怖度計算機</h1>
+    <p class="subtitle">Scary Level Calculator</p>
+
+    <div class="input-area">
+      <label for="l">パーソナルスペース l [m]</label>
+      <input id="l" type="number" step="any" min="0" placeholder="例：2.0">
+
+      <label for="n">対象人数 n [人]</label>
+      <input id="n" type="number" step="1" min="0" placeholder="例：3">
+
+      <label for="t">拘束時間 t [s]</label>
+      <input id="t" type="number" step="any" min="0" placeholder="例：60">
+
+      <label for="N">経験人数 N [人]</label>
+      <input id="N" type="number" step="1" min="0" placeholder="例：100">
+    </div>
+
+    <button id="calculate">計算する</button>
+    <button id="reset" class="secondary">リセット</button>
+
+    <section class="result">
+      <h2>計算結果</h2>
+      <p id="result">　</p>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
